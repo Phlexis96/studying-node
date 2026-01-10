@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "node-local-tests",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

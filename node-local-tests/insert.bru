@@ -1,0 +1,23 @@
+meta {
+  name: insert
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Harry Potter",
+    "year": 2000
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
