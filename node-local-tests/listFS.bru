@@ -1,0 +1,20 @@
+meta {
+  name: listFS
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:3000/fs
+  body: none
+  auth: inherit
+}
+
+headers {
+  x-api-key: sium
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

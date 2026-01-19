@@ -1,0 +1,41 @@
+meta {
+  name: insertMany
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:3000/insertMany
+  body: json
+  auth: inherit
+}
+
+headers {
+  x-api-key: sium
+}
+
+body:json {
+  [
+    {
+      "title": "Harry Potter",
+      "year": 2000
+    },
+    {
+      "title": "Lord of The Rings",
+      "year": 2002
+    },
+    {
+      "title": "Iron Man",
+      "year": 2009
+    },
+    {
+      "title": "Inception",
+      "year": 2012
+    }
+  ]
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
